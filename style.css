@@ -1,0 +1,29 @@
+*{
+    border: 1px solid black;
+}
+
+body{
+    background-image: url(./images/background.png);
+    background-size: cover;
+}
+.content{
+    width: 100dvw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#img_div{
+    width: 45%;
+}
+#foto{
+    /* justify-content: left; */
+    width: 100px;
+}
+
+
+#plasmo-inspector{
+    display: none;
+}
+#texto {
+    width: 45%;
+}

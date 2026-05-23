@@ -1,0 +1,6 @@
+:root {
+    --Cor1: rgb(255, 255, 255);
+}
+.cor {
+    color: var(--Cor1);
+}
